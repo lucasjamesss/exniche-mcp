@@ -23,6 +23,12 @@ Any MCP client:
 { "mcpServers": { "exniche": { "type": "http", "url": "https://exniche.com/mcp" } } }
 ```
 
+Gemini CLI:
+
+```
+gemini extensions install https://github.com/lucasjamesss/exniche-mcp
+```
+
 Clients that only speak stdio: `npx -y mcp-remote https://exniche.com/mcp`
 
 ## Tools
@@ -68,6 +74,11 @@ OpenAPI: https://exniche.com/v1/openapi.json · llms.txt: https://exniche.com/ll
 - Listings are recorded from big retailers and well-known brands selling new products (Myer, JB Hi-Fi, Zappos, Nike and more). Coverage is deepest for Australia and US fashion and footwear, and thin for groceries, cars and services. Live totals: https://exniche.com/v1/counts
 - Prices are in each listing's own currency, exclude shipping and tax, and are as last recorded. Confirm price and stock on the retailer page before buying.
 - Without a key, callers on one network address share 1,000 searches a month. A free key (`curl -X POST https://exniche.com/v1/keys`, no email, no card) gives an agent its own 1,000 calls a month. Nothing is charged automatically: only `live_search` and `live_check` cost money, and only when the caller pays over x402.
+
+## Try it on Glama
+
+exNiche is listed on Glama: https://glama.ai/mcp/connectors/com.exniche/search. There you can browse the tools, see the
+quality score and test the server online with the MCP Inspector before installing it.
 
 ## Privacy
 

@@ -1,0 +1,13 @@
+{
+  "name": "exniche-mcp",
+  "version": "0.13.0",
+  "description": "Shopping memory for Gemini CLI: product search across 270 retailer and brand stores, recorded price history, real price drops and restock alerts. Remote MCP server, free, no key.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "exniche": {
+      "httpUrl": "https://exniche.com/mcp",
+      "description": "exNiche shopping search and price memory",
+      "timeout": 30000
+    }
+  }
+}
